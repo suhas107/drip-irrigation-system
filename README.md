@@ -2,7 +2,7 @@
 
 # 💧 Automated Drip Irrigation System
 
-**An Arduino controller that waters crops only when the soil needs it, cutting water use by ~25% compared with fixed-time irrigation.**
+**An Arduino controller that waters crops only when the soil needs it, instead of on a fixed timer.**
 
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
 ![Embedded C](https://img.shields.io/badge/Embedded%20C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
@@ -63,7 +63,7 @@ Select land (1-3) ──► Select mode
 
 ## 📊 Result
 
-Compared with a fixed-time watering schedule, irrigating only when the soil is below the threshold reduced water usage by approximately **25%** in simulation.
+The pump runs only while soil moisture is below the threshold, so soil that is already wet is not watered again, unlike a fixed-time schedule. Water savings have not been measured.
 
 ## 📄 License
 
